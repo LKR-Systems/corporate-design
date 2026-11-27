@@ -1,0 +1,39 @@
+LKR·Systems – Logo-Paket (Stand 27.11.2026)
+==========================================
+
+01_Logo
+  SVG/   Vektor, beliebig skalierbar (Schrift in Pfade umgewandelt, keine Schrift nötig).
+         Ideal für Druck, Website, Beschriftung, Folie/Plott.
+  PNG/   Gleiche Varianten als Bild in 500 / 1000 / 2000 / 4000 px Breite.
+
+  Varianten:
+  farbig-fuer-dunkel   weiße Schrift + blauer Punkt, transparent → auf dunklen Flächen
+  farbig-fuer-hell     Navy-Schrift + blauer Punkt, transparent → auf hellen Flächen
+  farbig-auf-navy      mit Navy-Hintergrund (fertige Fläche)
+  farbig-auf-weiss     mit weißem Hintergrund (fertige Fläche)
+  weiss-auf-blau       Akzent-Version auf Signal-Blau
+  einfarbig-weiss/-navy/-schwarz   für Stempel, Gravur, Folie, Fax, 1-Farb-Druck
+  …_ohne-Zeile         ohne „IT | Netzwerk | Software“ (für kleine Größen < 45 mm)
+
+02_Icon („.LKR“)
+  SVG/ + PNG/ in 16–1024 px. „_eckig“ = ohne Rundung (für Plattformen, die selbst runden).
+  Favicon-Web/  favicon.ico, favicon.svg, apple-touch-icon, android-chrome → direkt für Websites.
+  Einbinden:  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+              <link rel="icon" href="/favicon.ico" sizes="48x48">
+              <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+03_Social-Media
+  LinkedIn, X/Twitter, Facebook, YouTube, Link-Vorschau (OG), Instagram, Profilbilder,
+  Teams/Zoom- und Desktop-Hintergrund, Logo für die Mail-Signatur.
+
+04_Corporate-Design
+  Styleguide als PDF (Farben, Schriften, Regeln, Geschäftsausstattung).
+
+05_Schriften
+  Space Grotesk (Logo/Headlines) und Inter (Text). Frei nutzbar (SIL Open Font License).
+
+Farben
+  Navy        #0D1320   RGB 13 19 32
+  Signal-Blau #2F7CF6   RGB 47 124 246
+  Stahlgrau   #9AA3B2   RGB 154 163 178
+  Nebelweiß   #F6F8FB   RGB 246 248 251
